@@ -1,10 +1,10 @@
 Completed or 'Good Enough' Milestones:
-* Implement intro cutscenes: First Half is done.
-* Implement Main Menu: Mostly completed with some effects left out.
-* Implement Save Menu: New Game and Exit Buttons are done.
+* Implemented intro cutscenes: First Half is done.
+* Implemented Main Menu: Mostly completed with some effects left out.
+* Implemented Save Menu: New Game and Exit Buttons are done.
+* Implemented Player creation with Professor Bamb'o.
 
 Current short term to do list:
-* Player creation with Professor Bamb'o.
 * Story cutscene.
 * Hero's House
 * Moki Town
