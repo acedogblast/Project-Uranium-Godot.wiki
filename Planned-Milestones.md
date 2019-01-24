@@ -9,3 +9,4 @@ Current short term to do list:
 * Hero's House
 * Moki Town
 * Saving System
+* Initial Mobile Work
