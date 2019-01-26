@@ -21,13 +21,13 @@ Download and Install Android SDK here: https://developer.android.com/studio/
 Download and Install a Java JDK (Oracle Jave 8 JDK recommended here: https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 Once that is done, follow steps 1 to 7 above then continue here.
-8. Make sure Main Scene is set to 'res://MobileControls.tscn'.
-9. Scroll down to Display and select Window.
-10. Make sure Resizable is set to Off, Stretch Mode to disabled, and Aspect to ignore.
-11. Open Editor -> Editor Settings
-12. Scroll down to Export and select Android
-13. Set the locations for Adb ('Location in Android SDK'/platform-tools/adb), Jarsigner ('Located in JDK folder'/bin/jarsigner), and the Debug Keystore(Provided in the project)
-14. Follow steps 12 to 15 above.
+1. Make sure Main Scene is set to 'res://MobileControls.tscn'.
+2. Scroll down to Display and select Window.
+3. Make sure Resizable is set to Off, Stretch Mode to disabled, and Aspect to ignore.
+4. Open Editor -> Editor Settings
+5. Scroll down to Export and select Android
+6. Set the locations for Adb ('Location in Android SDK'/platform-tools/adb), Jarsigner ('Located in JDK folder'/bin/jarsigner), and the Debug Keystore(Provided in the project)
+7. Follow steps 12 to 15 above.
 
 Additional Information on how to build for Android here : http://docs.godotengine.org/en/3.0/getting_started/workflow/export/exporting_for_android.html
 
