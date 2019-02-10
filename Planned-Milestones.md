@@ -5,6 +5,7 @@ Completed or 'Good Enough' Milestones:
 * Implemented Player creation with Professor Bamb'o.
 * Implemented first Story cutscene.
 * Implemented Mobile Touchscreen controls and support.
+
 Current short term to do list:
 * Hero's House
 * Moki Town
