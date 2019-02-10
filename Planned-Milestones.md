@@ -4,9 +4,9 @@ Completed or 'Good Enough' Milestones:
 * Implemented Save Menu: New Game and Exit Buttons are done.
 * Implemented Player creation with Professor Bamb'o.
 * Implemented first Story cutscene.
-
+* Implemented Mobile Touchscreen controls and support.
 Current short term to do list:
 * Hero's House
 * Moki Town
 * Saving System
-* Initial Mobile Work
+* Reworking the dialog box
