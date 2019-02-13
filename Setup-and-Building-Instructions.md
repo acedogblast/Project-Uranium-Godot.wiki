@@ -19,7 +19,7 @@
 
 ![](https://orig00.deviantart.net/41a0/f/2016/104/a/f/pou_by_fungumars-d9yxctl.ico)
 
-You can get a great looking logo for the game here: https://www.deviantart.com/fungumars/art/Pokemon-URANIUM-ICON-602858793
+You can get a cool looking logo for the game here: https://www.deviantart.com/fungumars/art/Pokemon-URANIUM-ICON-602858793
 
 **Android instructions**
 
