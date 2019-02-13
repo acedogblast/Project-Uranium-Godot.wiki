@@ -16,7 +16,9 @@
 15. Select Export Project and save it to a location.
 
 **Cool looking logo**
+
 ![](https://orig00.deviantart.net/41a0/f/2016/104/a/f/pou_by_fungumars-d9yxctl.ico)
+
 You can get a great looking logo for the game here: https://www.deviantart.com/fungumars/art/Pokemon-URANIUM-ICON-602858793
 
 **Android instructions**
@@ -37,5 +39,6 @@ Additional Information on how to build for Android here : http://docs.godotengin
 
 **What about iOS?**
 While I have coded in support for iOS (at least in the Godot Engine side), building for iOS is possible but is even more complicated due to the lack of a .apk file counterpart on Apple devices. 
+
 Check here for more infomation: http://docs.godotengine.org/en/3.0/getting_started/workflow/export/exporting_for_ios.html
 You will be on your own at this point. Good Luck!
