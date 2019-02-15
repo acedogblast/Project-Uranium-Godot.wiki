@@ -7,7 +7,6 @@ Completed or 'Good Enough' Milestones:
 * Implemented Mobile Touchscreen controls and support.
 
 Current short term to do list:
-* Hero's House
-* Moki Town
-* Saving System
 * Reworking the dialog box
+* Saving System
+* Battle Mechanics
