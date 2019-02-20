@@ -4,7 +4,7 @@
 
 Make sure you check the browser plug-in during installation.
 Add a new Browser source.
-Set the URL : 
+Set the URL to:
 
 `https://cdn.rawgit.com/sam0737/a0ee8ca253fc5c84b2aa2ac018f7b8ad/raw/108196e17c2c9d79ff60ed3bf788973ab94da9af/clock.html?style=font: bold 30px monospace; color: lightgray; display: inline-block; border-radius: 5px; padding: 2px 5px;background-color: rgba(0,0,0,0.5);&format=kk:mm:ss`
 
