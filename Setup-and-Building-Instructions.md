@@ -6,7 +6,7 @@
 5. Open Godot -> Import -> Select the project.godot file.
 6. Wait for assets to import. This will take a while.
 7. Open Project-> Project Settings -> Application -> Run.
-8. Make sure Main Scene is set to 'res://Intro.tscn'
+8. Make sure Main Scene is set to 'res://IntroScenes/Intro.tscn'
 9. Scroll down to Display and select Window.
 10. Make sure Resizable is set to On, Stretch Mode to 2d, and Aspect to keep.
 11. You can test the current state of the project by pressing the play button in the top right corner of the editor.
