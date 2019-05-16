@@ -95,7 +95,7 @@ You can get a cool looking logo for the game here: https://www.deviantart.com/fu
 Download and Install Android SDK here: https://developer.android.com/studio/
 Download and Install a Java JDK (Oracle Jave 8 JDK recommended here: https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-Once that is done, follow steps 1 to 7 above then continue here.
+Once that is done, follow steps 1 to 8 above then continue here.
 1. Make sure Main Scene is set to 'res://Utilities/MobileControls.tscn'.
 2. Scroll down to Display and select Window.
 3. Make sure Resizable is set to Off, Stretch Mode to disabled, and Aspect to ignore.
