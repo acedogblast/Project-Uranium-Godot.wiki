@@ -1,6 +1,6 @@
 **PC(Windows/Linux/Mac) instructions**
 1. Download/Clone the project.
-2. Download Godot 3.0.6 Here: https://downloads.tuxfamily.org/godotengine/3.0.6/
+2. Download Godot 3.1.1 Here: https://downloads.tuxfamily.org/godotengine/3.1.1/
 3. Get Pokemon Uranium in your own way.
 4. Copy the folders 'Audio', 'Fonts', and 'Graphics' into the Project-Uranium-Godot project folder.
 5. Follow instructions in ‘Fixing Assets’ bellow.
