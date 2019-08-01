@@ -41,7 +41,7 @@ and again for the other file: `ffmpeg.exe -i “computeropen.WAV” -c:a pcm_s16
 For Mac and Linux: `./ffmpeg -i “computerclose.WAV” -c:a pcm_s16le “computerclosePCM.wav”`
 and again for the other file: `./ffmpeg -i “computeropen.WAV” -c:a pcm_s16le “computeropenPCM.wav”`
 
-10. Copy the new ‘computeropenPCM.wav’ and ‘computeropenPCM.wav’ files into the ‘SE’ folder in the ‘Audio’ folder.
+10. Copy the new ‘computeropenPCM.wav’ and ‘computerclosePCM.wav’ files into the ‘SE’ folder in the ‘Audio’ folder.
 
 11. Delete the original ‘computerclose.WAV’ and ‘computeropen.WAV’ files in the ‘SE’ folder in the ‘Audio’ folder.
 
