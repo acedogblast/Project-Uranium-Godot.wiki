@@ -7,6 +7,4 @@ Completed or 'Good Enough' Milestones:
 * Implemented Mobile Touchscreen controls and support.
 
 Current short term to do list:
-* Reworking the dialog box
-* Saving System
-* Battle Mechanics
+* Resize tilemaps and make script to make fixes easier.
