@@ -5,6 +5,10 @@ Completed or 'Good Enough' Milestones:
 * Implemented Player creation with Professor Bamb'o.
 * Implemented first Story cutscene.
 * Implemented Mobile Touchscreen controls and support.
+* Resize tilemaps and make script to make fixes easier.
+* Moki Town mapping.
 
 Current short term to do list:
-* Resize tilemaps and make script to make fixes easier.
+* Battle System
+* Reworking the dialogue System
+* Improving Game scene to handle seamless map transitions.
