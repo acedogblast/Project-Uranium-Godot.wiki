@@ -11,7 +11,7 @@ To simplify the building process we have created an Auto-Builder program what wi
 
 **Cool looking logo**
 
-![](https://orig00.deviantart.net/41a0/f/2016/104/a/f/pou_by_fungumars-d9yxctl.ico)
+![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/8f0f7a16-4cd7-4af1-9538-9baf8d70c934/d9yxctl-6a8b61de-26ec-4221-a158-261cfe0b509b.png)
 
 You can get a cool looking logo for the game here: https://www.deviantart.com/fungumars/art/Pokemon-URANIUM-ICON-602858793
 
