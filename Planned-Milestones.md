@@ -7,8 +7,9 @@ Completed or 'Good Enough' Milestones:
 * Implemented Mobile Touchscreen controls and support.
 * Resize tilemaps and make script to make fixes easier.
 * Moki Town mapping.
+* Map transitions.
+
 
 Current short term to do list:
 * Battle System
-* Reworking the dialogue System
-* Improving Game scene to handle seamless map transitions.
+* Event System
