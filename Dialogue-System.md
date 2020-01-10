@@ -69,7 +69,7 @@ There's also another way to use this, through the usage of signals:
 ```gdscript
 func start_npc_trainer_dialogue():
 	...
-	DialogueSystem.set_dialogue_sequence("NPC_TRAINER")
+	DialogueSystem.set_dialogue_sequence("NPC_TRAINER_D")
 	DialogueSystem.start_dialogue_sequence()
 	yield(DialogueSystem, "dialogue_sequence_end")
 ```
