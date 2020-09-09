@@ -2,7 +2,7 @@
 
 **Requirements:**
 * A copy of the original game.
-* Java Oracle 8 to use the Auto-Builder ([You can get it here](https://www.java.com/en/download/))
+* Java JRE to use the Auto-Builder ([You can get it here](https://www.java.com/en/download/))
 * FFmpeg ([You can get it here](http://ffmpeg.org/download.html))
 
 To simplify the building process we have created an Auto-Builder program what will automatically build the game for you.[Auto-Builder Download](https://github.com/acedogblast/ProjectUraniumAutoBuilder/releases)
