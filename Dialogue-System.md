@@ -97,7 +97,8 @@ Currently, these are the existing files:
 - **Cutscenes.pot** - Contains text for cutscene events
 - **NPC.pot** - Contains text for NPC dialogue's
 - **UI.pot** - Contains text for UI elements
-- **Objects.pot** - Contains text of objects in the overworld
+- **Objects.pot** - Contains text of objects(Street signs, bookshelf, etc.) in the overworld
+- **Maps.pot** - Contains text of messages in the overworld
 
 When you add text, add it to one of these files. If you feel your text doesn't belong to any of these, you can create one. Below is a quick cheat sheet of commands to run for certain actions.
 
