@@ -1,5 +1,8 @@
 **Instructions**
 
+**Current version of the project uses Godot 3.X**.
+Porting to Godot 4.X is a work in progress.
+
 **Requirements:**
 * A copy of the original game.
 * If you are not using Windows you will need the Java JRE to use the Auto-Builder ([You can get it here](https://www.java.com/en/download/))
